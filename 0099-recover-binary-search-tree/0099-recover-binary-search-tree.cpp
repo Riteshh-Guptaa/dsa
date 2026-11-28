@@ -11,14 +11,12 @@
  */
 class Solution {
 public:
-    TreeNode* first = NULL;
-    TreeNode* middle = NULL;
-    TreeNode* last = NULL;
-    TreeNode* prev = NULL;
-    void inorder(TreeNode* root){
-        if(root == NULL) return;
-        inorder(root->left);
-        if(prev && prev->val > root->val){
+    void changingNodes(TreeNode* root, TreeNode*& first, TreeNode*& middle, TreeNode*& last, TreeNode*& prev){
+        TreeNode* curr = root;
+        if(curr == NULL) return;
+        changingNodes(root->left, first, middle, last, prev);
+
+        if(prev != NULL && prev->val > root->val){
             if(first == NULL){
                 first = prev;
                 middle = root;
@@ -27,16 +25,24 @@ public:
             }
         }
         prev = root;
+        changingNodes(root->right, first, middle, last, prev);
 
-        inorder(root->right);
     }
     void recoverTree(TreeNode* root) {
-        inorder(root);
-        if(last != NULL){
-            swap(first->val, last->val);
+        TreeNode* first = NULL;
+        TreeNode* middle = NULL;
+        TreeNode* last = NULL;
+        TreeNode* prev = NULL;
 
+        changingNodes(root, first, middle, last, prev);
+        if(last == NULL){
+            int x = first->val;
+            first->val = middle->val;
+            middle->val = x;
         }else{
-            swap(first->val, middle->val);
+            int x = first->val;
+            first->val = last->val;
+            last->val = x;
         }
     }
 };
