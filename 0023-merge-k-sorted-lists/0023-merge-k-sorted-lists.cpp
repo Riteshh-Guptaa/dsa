@@ -15,15 +15,15 @@ public:
         vector<pair<int, ListNode*>>,
         greater<pair<int, ListNode*>>> pq;
 
-        for(auto node : lists){
-            if(node != NULL){
-                pq.push({node->val, node});
+        ListNode* dummy = new ListNode();
+        ListNode* tail = dummy;
 
+        for(auto list : lists){
+            if(list != NULL){
+                pq.push({list->val, list});
             }
         }
 
-        ListNode* dummy = new ListNode(-1);
-        ListNode* tail = dummy;
         while(!pq.empty()){
             auto[val, node] = pq.top();
             pq.pop();
@@ -34,6 +34,7 @@ public:
             if(node->next != NULL){
                 pq.push({node->next->val, node->next});
             }
+            tail->next = NULL;
         }
         return dummy->next;
     }
