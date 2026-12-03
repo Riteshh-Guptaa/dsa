@@ -1,31 +1,25 @@
 class Solution {
 public:
     bool isNStraightHand(vector<int>& hand, int groupSize) {
-        int n = hand.size();
-        if(n % groupSize != 0) return false;
-
         map<int, int> mp;
-        for(int num : hand){
-            mp[num]++;
+        if(hand.size() % groupSize != 0) return false; 
+
+        for(int h : hand){
+            mp[h]++;
         }
 
         while(!mp.empty()){
             int start = mp.begin()->first;
 
             for(int i = 0; i < groupSize; i++){
-                int curr = start + i;
-
-                if(mp.find(curr) == mp.end()){
+                int newE = start + i;
+                if(mp.find(newE) == mp.end()){
                     return false;
                 }
-
-                mp[curr]--;
-
-                if(mp[curr] == 0){
-                    mp.erase(curr);
-                }
+                mp[newE]--;
+                if(mp[newE] == 0) mp.erase(newE);
             }
-        
+
         }
         return true;
     }
