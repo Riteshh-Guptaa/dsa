@@ -1,1 +1,1 @@
-<h2>design-twitter Notes</h2><hr>[ Time taken: 38m 10s ]
+<h2>design-twitter Notes</h2><hr>[ Time taken: 16m 8s ]
