@@ -1,44 +1,38 @@
 class Solution {
 public:
     int leastInterval(vector<char>& tasks, int n) {
-        vector<int> space(26, 0);
-
-        for(char task : tasks){
-            space[task - 'A']++;
+        vector<int> freq(26, 0);
+        for(int x : tasks){
+            freq[x- 'A']++; 
         }
 
         priority_queue<int> pq;
-        for(int sp : space){
-            if(sp > 0){
-                pq.push(sp);
+        for(int f : freq){
+            if(f > 0){
+                pq.push(f);
             }
         }
-
         int time = 0;
         while(!pq.empty()){
             int cycle = n + 1;
             vector<int> temp;
-
             while(!pq.empty() && cycle > 0){
-                int val = pq.top();
-                pq.pop();
+              int cnt = pq.top();
+              pq.pop();
+              cnt--;
+              cycle--;
+              time++;
+              if(cnt > 0){
+                temp.push_back(cnt);
+              }
 
-                val--;
-                if(val > 0){
-                    temp.push_back(val);
-                }
-
-                time++;
-                cycle--;
-            }
-
-            for(int cnt : temp){
-                pq.push(cnt);
-            }
-
-            if(!pq.empty()){
+          }
+              for(int i : temp){
+                pq.push(i);
+              }
+              if(!pq.empty()){
                 time += cycle;
-            }
+              }
         }
         return time;
     }
