@@ -1,79 +1,79 @@
 class LRUCache {
-
-struct Node{
-    int value;
-    int key;
-    Node* next;
-    Node* prev;
-    Node(int _value, int _key){
-        value = _value;
-        key = _key;
-        next = NULL;
-        prev = NULL;
-    }
-};
-
-unordered_map<int, Node*> mp;
-Node* head;
-Node* tail;
-int cap;
-
 public:
-    LRUCache(int capacity) {
-        cap = capacity;
+    struct Node{
+        int val;
+        int key;
+        Node* next;
+        Node* prev;
+        Node(int _val, int _key){
+            val = _val;
+            key = _key;
+            next = NULL;
+            prev = NULL;
+        }
+    };
+
+    Node* head;
+    Node* tail;
+    int cap;
+    unordered_map<int, Node*> keyNode;
+
+    LRUCache(int capacity) {  
         head = new Node(-1, -1);
         tail = new Node(-1, -1);
+        cap = capacity;
         head->next = tail;
         tail->prev = head;
     }
 
-    void addFront(Node* node){
-        Node* temp = head->next;
+    void addNode(Node* node){
+        Node* newNode = head->next;
+        newNode->prev = node;
         head->next = node;
-        temp->prev = node;
+        node->next = newNode;
         node->prev = head;
-        node->next = temp;
-    }
 
+    }
     void removeNode(Node* node){
-        Node* nodeFront = node->next;
-        Node* nodeBack = node->prev;
-        nodeFront->prev = nodeBack;
-        nodeBack->next = nodeFront;
-    }
-    int get(int key) {
-        if(mp.find(key) == mp.end()){
-            return -1;
-        }
+        if(node == NULL) return;
+        Node* delFront = node->next;
+        Node* delBack = node->prev;
 
-        Node* node = mp[key];
-        int val = node->value;
+        delFront->prev = delBack;
+        delBack->next = delFront;
+    
+    }
+    
+    int get(int key) {
+        if(keyNode.find(key) == keyNode.end()) return -1;
+
+        Node* node = keyNode[key];
+        int value = node->val;
         removeNode(node);
-        addFront(node);
-        return val;
-    } 
+        addNode(node);
+        return value;
+    }
     
     void put(int key, int value) {
-        if(mp.find(key) != mp.end()){
-            Node* node = mp[key];
+        if(cap == 0) return;
+        if(keyNode.find(key) != keyNode.end()){
+            Node* node = keyNode[key];
+            node->val = value;
             removeNode(node);
-            node->value = value;
-            addFront(node);
+            addNode(node);
             return;
-
         }
-
-        if(mp.size() == cap){
-            Node* node = tail->prev;
-            mp.erase(node->key);
-            removeNode(node);
-            delete node;
+        if(keyNode.size() == cap){
+            Node* nodeToDelete = tail->prev;
+            removeNode(nodeToDelete);
+          
+            keyNode.erase(nodeToDelete->key);
+            delete nodeToDelete;         
         }
 
         Node* node = new Node(value, key);
-        mp[key] = node;
-        addFront(node);
-
+        addNode(node);
+        keyNode[key] = node;
     }
 };
 
