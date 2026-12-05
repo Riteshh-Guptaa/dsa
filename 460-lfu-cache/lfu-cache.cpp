@@ -1,87 +1,83 @@
 class LFUCache {
-struct Node{
-    int val;
-    int key;
-    int cnt;
-    Node* next;
-    Node* prev;
-
-    Node(int _val, int _key){
-        val = _val;
-        key = _key;
-        cnt = 1;
-    }
-};
-
-struct List{
-    Node* head;
-    Node* tail;
-    int size;
-
-    List(){
-        head = new Node(-1, -1);
-        tail = new Node(-1, -1);
-        head->next = tail;
-        tail->prev = head;
-        size = 0;
-    }
-
-    void removeNode(Node* node){
-        Node* frontNode = node->next;
-        Node* backNode = node->prev;
-
-        frontNode->prev = backNode;
-        backNode->next = frontNode;
-        size--;
-    }
-
-    void addFront(Node* node){
-        Node* temp = head->next;
-        temp->prev = node;
-        head->next = node;
-        node->next = temp;
-        node->prev = head;
-        size++;
-    }
-};
-
-unordered_map<int, Node*> mp;
-unordered_map<int, List*> freqListMap;
-int curSize;
-int cap;
-int minFreq;
-
-
-void updateFreqListMap(Node* node){
-    List* list = freqListMap[node->cnt];
-    list->removeNode(node);
-    if(list->size == 0 && minFreq == node->cnt){
-        minFreq++;
-    }
-
-    node->cnt++;
-
-    List* newList = freqListMap.find(node->cnt) == freqListMap.end() ? new List() : freqListMap[node->cnt];
-    newList->addFront(node);
-    freqListMap[node->cnt] = newList;
-};
-
 public:
+    struct Node{
+        int val;
+        int key;
+        int cnt;
+        Node* next;
+        Node* prev;
+        Node(int _val, int _key){
+            cnt = 1;
+            next = NULL;
+            prev = NULL;
+            val = _val;
+            key = _key;
+        }
+    };
+
+    struct List{
+        Node* head;
+        Node* tail;
+        int size;
+
+        List(){
+            head = new Node(-1, -1);
+            tail = new Node(-1, -1);
+            head->next = tail;
+            tail->prev = head;
+            size = 0;
+        }
+
+
+        void addNode(Node* node){
+            Node* P = head->next;
+            P->prev = node;
+            head->next = node;
+            node->prev = head;
+            node->next = P;
+            size++;
+        }
+
+        void removeNode(Node* node){
+            Node* frontNode = node->next;
+            Node* prevNode = node->prev;
+            frontNode->prev = prevNode;
+            prevNode->next = frontNode;
+            size--;
+        }
+    };
+
+    int curSize;
+    int minFreq;
+    int cap;
+    unordered_map<int, Node*> mp;
+    unordered_map<int, List*> freqListMap;
     LFUCache(int capacity) {
         cap = capacity;
         curSize = 0;
         minFreq = 0;
     }
-    
-    int get(int key) {
-        if(mp.find(key) == mp.end()){
-            return -1;
-        }
 
+    void updateFreqListMap(Node* node){
+        List* list = freqListMap[node->cnt];
+        list->removeNode(node);
+        if(list->size == 0 && minFreq == node->cnt){
+            minFreq++;
+
+        }
+        node->cnt++;
+
+        List* newList = freqListMap.find(node->cnt) == freqListMap.end() ? new List() : freqListMap[node->cnt];
+
+        newList->addNode(node);
+        freqListMap[node->cnt] = newList;
+    }
+    int get(int key) {
+        if(mp.find(key) == mp.end()) return -1;
         Node* node = mp[key];
-        int x = node->val;
+        int value = node->val;
         updateFreqListMap(node);
-        return x;
+        return value;
     }
     
     void put(int key, int value) {
@@ -92,23 +88,23 @@ public:
             updateFreqListMap(node);
             return;
         }
-        if(curSize == cap){
-            List* delList = freqListMap[minFreq];
-            Node* temp = delList->tail->prev;
-            delList->removeNode(temp);
-            mp.erase(temp->key);
+
+        if(cap == curSize){
+            List* list = freqListMap[minFreq];
+            Node* nodeToDel = list->tail->prev;
+            list->removeNode(nodeToDel);
             curSize--;
-            delete temp;
+            mp.erase(nodeToDel->key);
+            delete nodeToDel;
         }
 
         Node* node = new Node(value, key);
         minFreq = 1;
-        List* list = freqListMap.find(minFreq) == freqListMap.end() ? new List() : freqListMap[minFreq];
-        list->addFront(node);
         mp[key] = node;
-        freqListMap[minFreq] = list;
         curSize++;
-
+        List* newList = freqListMap.find(minFreq) == freqListMap.end() ? new List() : freqListMap[minFreq];
+        newList->addNode(node);
+        freqListMap[minFreq] = newList;
     }
 };
 
