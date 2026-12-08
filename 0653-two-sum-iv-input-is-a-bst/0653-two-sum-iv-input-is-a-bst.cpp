@@ -18,8 +18,8 @@ public:
         int right = ans.size() - 1;
         while(left < right){
             if(ans[left] + ans[right] == k) return true;
-            else if(ans[left] + ans[right] > k) right--;
-            else left++; 
+            if(ans[left] + ans[right] > k) right--;
+            if(ans[left] + ans[right] < k) left++;
         }
         return false;
     }
