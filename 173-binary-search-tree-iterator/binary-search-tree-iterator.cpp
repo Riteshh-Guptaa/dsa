@@ -10,30 +10,29 @@
  * };
  */
 class BSTIterator {
-private:
-    stack<TreeNode*> st;
-    void pushLeft(TreeNode* root){
-        while(root != NULL){
+public:
+    stack<TreeNode* > st;
+    void leftRoot(TreeNode* root){
+        while(root){
             st.push(root);
             root = root->left;
         }
     }
-public:
     BSTIterator(TreeNode* root) {
-       pushLeft(root);
+        leftRoot(root);
     }
     
     int next() {
-        TreeNode* node = st.top();
+        TreeNode* x = st.top();
         st.pop();
-
-        pushLeft(node->right);
-
-        return node->val;
+        if(x->right){
+            leftRoot(x->right);
+        }
+        return x->val;
     }
     
     bool hasNext() {
-        return (!st.empty());
+        return !st.empty();
     }
 };
 
