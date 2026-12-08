@@ -11,23 +11,31 @@
  */
 class Solution {
 public:
+    TreeNode* first = NULL;
+    TreeNode* middle = NULL;
+    TreeNode* last = NULL;
+    TreeNode* prev = NULL;
     void recoverTree(TreeNode* root) {
-        vector<int> ans;
-        solver(root, ans);
-        sort(ans.begin(), ans.end());
-        int i = 0;
-        solver2(root, ans, i);
+        TreeNode* curr = root;
+        inorder(curr);
+        if(last == NULL){
+            swap(first->val, middle->val);
+        }else{
+            swap(first->val, last->val);
+        }
     }
-    void solver(TreeNode* root, vector<int> &ans){
-        if(root == NULL) return;
-        solver(root->left, ans);
-        ans.push_back(root->val);
-        solver(root->right, ans);
-    }
-    void solver2(TreeNode* root, vector<int> &ans, int &i){
-        if(root == NULL || i >= ans.size()) return;
-        solver2(root->left, ans, i);
-        root->val = ans[i++];
-        solver2(root->right, ans, i);
-    }
+    void inorder(TreeNode* curr){
+        if(curr == NULL) return;
+        inorder(curr->left);
+        if(prev && prev->val > curr->val){
+            if(first == NULL){
+                first = prev;
+                middle = curr;
+            }else{
+                last = curr;
+            }
+        }
+        prev = curr;
+        inorder(curr->right);
+    }    
 };
