@@ -11,17 +11,17 @@
  */
 class Solution {
 public:
-    int sumFinder(TreeNode* root, int& maxi){
+    int solver(TreeNode* root, int &maxi){
         if(root == NULL) return 0;
-
-        int lh = max(0, sumFinder(root->left, maxi));
-        int rh = max(0, sumFinder(root->right, maxi));
-        maxi = max(maxi, root->val + lh + rh);
-        return max(lh, rh) + root->val;
+        int leftSum = max(0, solver(root->left, maxi));
+        int rightSum = max(0, solver(root->right, maxi));
+        int ans = root->val + max(rightSum,leftSum);
+        maxi = max(maxi, root->val + leftSum + rightSum);
+        return ans;
     }
     int maxPathSum(TreeNode* root) {
         int maxi = INT_MIN;
-        sumFinder(root, maxi);
+        solver(root, maxi);
         return maxi;
     }
 };
