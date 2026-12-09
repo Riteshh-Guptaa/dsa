@@ -11,20 +11,19 @@
  */
 class Solution {
 public:
-    bool isBalanced(TreeNode* root) {
-        return dfsHeight(root) != -1;
-    }
-
-    int dfsHeight(TreeNode* root){
+    int checker(TreeNode* root){
         if(root == NULL) return 0;
+        int leftHeight = checker(root->left);
+        if(leftHeight == -1) return -1;
+        int rightHeight = checker(root->right);
+        if(rightHeight == -1) return -1;
+        if(abs(leftHeight - rightHeight) > 1) return -1;
+        return 1 + max(leftHeight, rightHeight);
 
-        int lh = dfsHeight(root->left);
-        if(lh == -1) return -1;
-        int rh = dfsHeight(root->right);
-        if(rh == -1) return -1;
-
-        if(abs(rh - lh) > 1) return -1;
-
-        return 1 + max(lh, rh);
     }
+    bool isBalanced(TreeNode* root) {
+            return checker(root) != -1;
+    }
+    
+
 };
