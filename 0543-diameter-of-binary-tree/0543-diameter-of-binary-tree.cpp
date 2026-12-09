@@ -11,18 +11,17 @@
  */
 class Solution {
 public:
-    int dfsDiameter(TreeNode* root, int &D){
+    int solver(TreeNode* root, int &maxi){
         if(root == NULL) return 0;
-
-        int lh = dfsDiameter(root->left, D);
-        int rh = dfsDiameter(root->right, D);
-        D = max(lh + rh, D);
+        int lh = solver(root->left, maxi);
+        int rh = solver(root->right, maxi);
+        maxi = max(maxi, lh + rh);
         return max(lh, rh) + 1;
 
     }
     int diameterOfBinaryTree(TreeNode* root) {
-        int D = 0;
-        dfsDiameter(root, D);
-        return D;
+        int maxi = 0;
+        solver(root, maxi);
+        return maxi;
     }
 };
