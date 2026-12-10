@@ -12,24 +12,25 @@
 class Solution {
 public:
     vector<vector<int>> zigzagLevelOrder(TreeNode* root) {
+        bool straight = false;
         vector<vector<int>> ans;
-        if(root == NULL) return ans;
-
         queue<TreeNode*> q;
+        if(root == NULL) return ans;
         q.push(root);
-
-        bool isReverse = false;
-
         while(!q.empty()){
-            int n = q.size();
-            vector<int> level(n);
-        
-            for(int i = 0; i < n; i++){
-                TreeNode* node = q.front();
-                q.pop();
 
-                int index = isReverse ? n - 1 - i : i;
-                level[index] = node->val;
+            int size = q.size();
+            vector<int> temp(size);
+            straight = !straight;
+            for(int i = 0; i < size; i++){
+                auto node = q.front();
+                q.pop();
+                if(straight == false){
+                    temp[size - 1 - i] = node->val;
+                }else{
+                    temp[i] = node->val;
+                }
+                
                 if(node->left){
                     q.push(node->left);
                 }
@@ -37,9 +38,7 @@ public:
                     q.push(node->right);
                 }
             }
-            ans.push_back(level);
-            isReverse = !isReverse;
-
+            ans.push_back(temp);
         }
         return ans;
     }
