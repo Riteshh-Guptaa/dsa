@@ -12,40 +12,37 @@
 class Solution {
 public:
     vector<vector<int>> verticalTraversal(TreeNode* root) {
-        map<int, map<int, multiset<int>>> nodes;
-        queue<pair<TreeNode*, pair<int, int>>> q;
+        map<int, map<int, multiset<int>>> mp;
+        vector<vector<int>> ans;
+        if(root == NULL) return ans;
 
-        
+        queue<pair<TreeNode*, pair<int, int>>> q;
         q.push({root, {0, 0}});
+
         while(!q.empty()){
-            auto front = q.front();
+            auto[node, pos] = q.front();
             q.pop();
 
-            TreeNode* node = front.first;
-            int row = front.second.first;
-            int col = front.second.second;
-
-            nodes[col][row].insert(node->val);
+            mp[pos.second][pos.first].insert(node->val);
 
             if(node->left){
-                q.push({node->left, {row + 1, col - 1}});
+                q.push({node->left, {pos.first + 1, pos.second - 1}});
 
             }
             if(node->right){
-                q.push({node->right, {row + 1, col + 1}});
+                q.push({node->right, {pos.first + 1, pos.second + 1}});
             }
         }
-        vector<vector<int>> ans;
-        for(auto &col : nodes){
-            vector<int> level;
-            for(auto &row : col.second){
-                for(int val : row.second){
-                    level.push_back(val);
+
+        for(auto &key : mp){
+            vector<int> temp;
+            for(auto &row : key.second){
+                for(int i : row.second){
+                    temp.push_back(i);
                 }
             }
-            ans.push_back(level);
+            ans.push_back(temp);
         }
         return ans;
-
     }
 };
