@@ -16,6 +16,7 @@ public:
         if(Left == NULL && Right == NULL) return NULL;
         if(Left && Right) return root;
         if(Left) return Left;
-        if(right) return Right;
+        return Right;
+
     }
 };
