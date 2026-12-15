@@ -9,65 +9,49 @@
  */
 class Solution {
 public:
-    void MarkParents(TreeNode* root, unordered_map<TreeNode*, TreeNode*> &mp){
+    void parentHolder(unordered_map<TreeNode*, TreeNode*> &mp, TreeNode* root){
         if(root == NULL) return;
-
-        queue<TreeNode* > q;
-        q.push(root);
-
-        while(!q.empty()){
-            auto node = q.front();
-            q.pop();
-
-            if(node->left){
-                q.push(node->left);
-                mp[node->left] = node;
-            }
-
-            if(node->right){
-                q.push(node->right);
-                mp[node->right] = node;
-            }
+        if(root->left){
+            mp[root->left] = root;
         }
+        if(root->right){
+            mp[root->right] = root;
+        }
+        parentHolder(mp, root->left);
+        parentHolder(mp, root->right);
     }
     vector<int> distanceK(TreeNode* root, TreeNode* target, int k) {
-        unordered_map<TreeNode*, TreeNode*> parents;
-
-        MarkParents(root, parents);
+        
+        unordered_map<TreeNode*, TreeNode*> mp;
+        parentHolder(mp, root);
         vector<int> ans;
-        if(root == NULL || target == NULL) return ans;
-        unordered_set<TreeNode*> visited;
-        visited.insert(target);
-
+        if(target == NULL) return ans;
         queue<TreeNode*> q;
         q.push(target);
-
+        unordered_set<TreeNode*> visited;
+        visited.insert(target);
         while(!q.empty()){
-          int n = q.size();
-          if(k == 0) break;
-          for(int i = 0; i < n; i++){
-            
-            auto node = q.front();
-            q.pop();
-
-            if(node->left && !visited.count(node->left)){
-                visited.insert(node->left);
-                q.push(node->left);
+            int size = q.size();
+            if(k == 0) break;
+            for(int i = 0; i < size; i++){
+                TreeNode* node = q.front();
+                q.pop();
+                if(node->left && visited.find(node->left) == visited.end()){
+                    visited.insert(node->left);
+                    q.push(node->left);
+                }
+                if(node->right && visited.find(node->right) == visited.end()){
+                    q.push(node->right);
+                    visited.insert(node->right); 
+                }
+                if(mp.find(node) != mp.end() && visited.find(mp[node]) == visited.end()){
+                    q.push(mp[node]);
+                    visited.insert(mp[node]);
+                }
             }
-
-            if(node->right && !visited.count(node->right)){
-                visited.insert(node->right);
-                q.push(node->right);
-            }
-
-            if(parents.count(node) && !visited.count(parents[node])){
-                visited.insert(parents[node]);
-                q.push(parents[node]);
-            }
-          }
-          k--;
+            k--;
         }
-       
+
         while(!q.empty()){
             ans.push_back(q.front()->val);
             q.pop();
