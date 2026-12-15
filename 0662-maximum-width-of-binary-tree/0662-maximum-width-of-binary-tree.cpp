@@ -14,33 +14,30 @@ public:
     int widthOfBinaryTree(TreeNode* root) {
         if(root == NULL) return 0;
         queue<pair<TreeNode*, unsigned long long>> q;
-        unsigned long long ans = 0;
         q.push({root, 0});
-
+        unsigned long long maxi = 0;
         while(!q.empty()){
-            int n = q.size();
+            int size = q.size();
             unsigned long long start = q.front().second;
-            unsigned long long first = 0, last = 0;
-
-            for(int i = 0; i < n; i++){
-                auto[node, index] = q.front();
+            unsigned long long last = 0;
+            for(int i = 0; i < size; i++){
+                auto[node, x] = q.front();
                 q.pop();
-
-                index -= start;
-
-                if(i == 0) first = index;
-                if(i == n - 1) last = index;
-
+                if(i == size - 1){
+                    last = x;
+                    last -= start;
+                }
                 if(node->left){
-                    q.push({node->left, 2 * index + 1});
+                    q.push({node->left, 2 * x + 1});
                 }
                 if(node->right){
-                    q.push({node->right, 2 * index + 2});
+                    q.push({node->right, 2 * x + 2});
                 }
             }
-            ans = max(ans, last - first + 1);
+                maxi = max(maxi, last + 1);
 
         }
-        return ans;
+            return maxi;
+
     }
 };
