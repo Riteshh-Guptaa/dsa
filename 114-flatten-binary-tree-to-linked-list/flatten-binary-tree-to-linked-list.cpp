@@ -10,15 +10,21 @@
  * };
  */
 class Solution {
-public:;
-    TreeNode* prev = NULL;
-    void flatten(TreeNode* root) {
+public:
+    void solver(TreeNode* root, TreeNode* &prev){
         if(root == NULL) return;
-        flatten(root->right);
-        flatten(root->left);
+
+        solver(root->right, prev);
+        solver(root->left, prev);
 
         root->right = prev;
         root->left = NULL;
         prev = root;
+    }
+    void flatten(TreeNode* root) {
+        if(root == NULL) return;
+        TreeNode* prev = NULL;
+
+        solver(root, prev);
     }
 };
