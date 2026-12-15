@@ -13,25 +13,21 @@ class Solution {
 public:
     int countNodes(TreeNode* root) {
         if(root == NULL) return 0;
-
-        int leftCount = 0, rightCount = 0;
-        TreeNode* leftHeight = root;
-        TreeNode* rightHeight = root;
-
-        while(leftHeight){
-            leftHeight = leftHeight->left;
-            leftCount++;
-        }  
-
-        while(rightHeight){
-            rightHeight = rightHeight->right;
-            rightCount++;
+        int leftHeight = 0, rightHeight = 0;
+        TreeNode* temp = root;
+        while(temp){
+            temp = temp->left;
+            leftHeight++;
+        }
+        temp = root;
+        while(temp){
+            temp = temp->right;
+            rightHeight++;
         }
 
-        if(leftCount == rightCount){
-            return (1 << leftCount) - 1;
+        if(leftHeight == rightHeight){
+            return (1 << rightHeight) - 1;
         }
-
-        return 1 + countNodes(root->left) + countNodes(root->right);
+        return countNodes(root->left) + countNodes(root->right) + 1;
     }
 };
