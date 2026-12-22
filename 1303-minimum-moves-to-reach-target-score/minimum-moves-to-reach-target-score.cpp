@@ -13,10 +13,7 @@ public:
             steps++;
           }
         }
-      while(target > 1){
-        steps++;
-        target--;
-      }
+
       return steps + (target - 1);
 
     }
