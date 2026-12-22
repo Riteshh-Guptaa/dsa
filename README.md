@@ -203,6 +203,7 @@
 | [0282-expression-add-operators](https://github.com/Riteshh-Guptaa/dsa/tree/master/0282-expression-add-operators) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Riteshh-Guptaa/dsa/tree/master/1248-count-number-of-nice-subarrays) |
 | [1922-count-good-numbers](https://github.com/Riteshh-Guptaa/dsa/tree/master/1922-count-good-numbers) |
+| [2139-minimum-moves-to-reach-target-score](https://github.com/Riteshh-Guptaa/dsa/tree/master/2139-minimum-moves-to-reach-target-score) |
 ## Array
 |  |
 | ------- |
@@ -389,6 +390,7 @@
 | [0678-valid-parenthesis-string](https://github.com/Riteshh-Guptaa/dsa/tree/master/0678-valid-parenthesis-string) |
 | [0846-hand-of-straights](https://github.com/Riteshh-Guptaa/dsa/tree/master/0846-hand-of-straights) |
 | [0860-lemonade-change](https://github.com/Riteshh-Guptaa/dsa/tree/master/0860-lemonade-change) |
+| [2139-minimum-moves-to-reach-target-score](https://github.com/Riteshh-Guptaa/dsa/tree/master/2139-minimum-moves-to-reach-target-score) |
 ## Prefix Sum
 |  |
 | ------- |
