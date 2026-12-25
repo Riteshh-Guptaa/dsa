@@ -64,6 +64,7 @@
 | [0496-next-greater-element-i](https://github.com/Riteshh-Guptaa/dsa/tree/master/0496-next-greater-element-i) |
 | [0621-task-scheduler](https://github.com/Riteshh-Guptaa/dsa/tree/master/0621-task-scheduler) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Riteshh-Guptaa/dsa/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0721-accounts-merge](https://github.com/Riteshh-Guptaa/dsa/tree/master/0721-accounts-merge) |
 | [0846-hand-of-straights](https://github.com/Riteshh-Guptaa/dsa/tree/master/0846-hand-of-straights) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Riteshh-Guptaa/dsa/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0904-fruit-into-baskets](https://github.com/Riteshh-Guptaa/dsa/tree/master/0904-fruit-into-baskets) |
@@ -154,6 +155,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/Riteshh-Guptaa/dsa/tree/master/0451-sort-characters-by-frequency) |
 | [0455-assign-cookies](https://github.com/Riteshh-Guptaa/dsa/tree/master/0455-assign-cookies) |
 | [0621-task-scheduler](https://github.com/Riteshh-Guptaa/dsa/tree/master/0621-task-scheduler) |
+| [0721-accounts-merge](https://github.com/Riteshh-Guptaa/dsa/tree/master/0721-accounts-merge) |
 | [0846-hand-of-straights](https://github.com/Riteshh-Guptaa/dsa/tree/master/0846-hand-of-straights) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Riteshh-Guptaa/dsa/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1331-rank-transform-of-an-array](https://github.com/Riteshh-Guptaa/dsa/tree/master/1331-rank-transform-of-an-array) |
@@ -187,6 +189,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/Riteshh-Guptaa/dsa/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/Riteshh-Guptaa/dsa/tree/master/0451-sort-characters-by-frequency) |
 | [0678-valid-parenthesis-string](https://github.com/Riteshh-Guptaa/dsa/tree/master/0678-valid-parenthesis-string) |
+| [0721-accounts-merge](https://github.com/Riteshh-Guptaa/dsa/tree/master/0721-accounts-merge) |
 | [1021-remove-outermost-parentheses](https://github.com/Riteshh-Guptaa/dsa/tree/master/1021-remove-outermost-parentheses) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Riteshh-Guptaa/dsa/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Riteshh-Guptaa/dsa/tree/master/1781-sum-of-beauty-of-all-substrings) |
@@ -265,6 +268,7 @@
 | [0542-01-matrix](https://github.com/Riteshh-Guptaa/dsa/tree/master/0542-01-matrix) |
 | [0621-task-scheduler](https://github.com/Riteshh-Guptaa/dsa/tree/master/0621-task-scheduler) |
 | [0704-binary-search](https://github.com/Riteshh-Guptaa/dsa/tree/master/0704-binary-search) |
+| [0721-accounts-merge](https://github.com/Riteshh-Guptaa/dsa/tree/master/0721-accounts-merge) |
 | [0735-asteroid-collision](https://github.com/Riteshh-Guptaa/dsa/tree/master/0735-asteroid-collision) |
 | [0778-swim-in-rising-water](https://github.com/Riteshh-Guptaa/dsa/tree/master/0778-swim-in-rising-water) |
 | [0846-hand-of-straights](https://github.com/Riteshh-Guptaa/dsa/tree/master/0846-hand-of-straights) |
@@ -466,6 +470,7 @@
 | [0547-number-of-provinces](https://github.com/Riteshh-Guptaa/dsa/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Riteshh-Guptaa/dsa/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Riteshh-Guptaa/dsa/tree/master/0662-maximum-width-of-binary-tree) |
+| [0721-accounts-merge](https://github.com/Riteshh-Guptaa/dsa/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/Riteshh-Guptaa/dsa/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/Riteshh-Guptaa/dsa/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/Riteshh-Guptaa/dsa/tree/master/0785-is-graph-bipartite) |
@@ -700,6 +705,7 @@
 | [0547-number-of-provinces](https://github.com/Riteshh-Guptaa/dsa/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Riteshh-Guptaa/dsa/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Riteshh-Guptaa/dsa/tree/master/0662-maximum-width-of-binary-tree) |
+| [0721-accounts-merge](https://github.com/Riteshh-Guptaa/dsa/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/Riteshh-Guptaa/dsa/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/Riteshh-Guptaa/dsa/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/Riteshh-Guptaa/dsa/tree/master/0785-is-graph-bipartite) |
@@ -748,6 +754,7 @@
 | ------- |
 | [0130-surrounded-regions](https://github.com/Riteshh-Guptaa/dsa/tree/master/0130-surrounded-regions) |
 | [0547-number-of-provinces](https://github.com/Riteshh-Guptaa/dsa/tree/master/0547-number-of-provinces) |
+| [0721-accounts-merge](https://github.com/Riteshh-Guptaa/dsa/tree/master/0721-accounts-merge) |
 | [0778-swim-in-rising-water](https://github.com/Riteshh-Guptaa/dsa/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/Riteshh-Guptaa/dsa/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/Riteshh-Guptaa/dsa/tree/master/1020-number-of-enclaves) |
