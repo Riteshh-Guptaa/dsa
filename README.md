@@ -266,6 +266,7 @@
 | [0621-task-scheduler](https://github.com/Riteshh-Guptaa/dsa/tree/master/0621-task-scheduler) |
 | [0704-binary-search](https://github.com/Riteshh-Guptaa/dsa/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/Riteshh-Guptaa/dsa/tree/master/0735-asteroid-collision) |
+| [0778-swim-in-rising-water](https://github.com/Riteshh-Guptaa/dsa/tree/master/0778-swim-in-rising-water) |
 | [0846-hand-of-straights](https://github.com/Riteshh-Guptaa/dsa/tree/master/0846-hand-of-straights) |
 | [0860-lemonade-change](https://github.com/Riteshh-Guptaa/dsa/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/Riteshh-Guptaa/dsa/tree/master/0875-koko-eating-bananas) |
@@ -305,6 +306,7 @@
 | [0621-task-scheduler](https://github.com/Riteshh-Guptaa/dsa/tree/master/0621-task-scheduler) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Riteshh-Guptaa/dsa/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0743-network-delay-time](https://github.com/Riteshh-Guptaa/dsa/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/Riteshh-Guptaa/dsa/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Riteshh-Guptaa/dsa/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1631-path-with-minimum-effort](https://github.com/Riteshh-Guptaa/dsa/tree/master/1631-path-with-minimum-effort) |
 ## Bucket Sort
@@ -372,6 +374,7 @@
 | [0493-reverse-pairs](https://github.com/Riteshh-Guptaa/dsa/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Riteshh-Guptaa/dsa/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/Riteshh-Guptaa/dsa/tree/master/0704-binary-search) |
+| [0778-swim-in-rising-water](https://github.com/Riteshh-Guptaa/dsa/tree/master/0778-swim-in-rising-water) |
 | [0875-koko-eating-bananas](https://github.com/Riteshh-Guptaa/dsa/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/Riteshh-Guptaa/dsa/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Riteshh-Guptaa/dsa/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -424,6 +427,7 @@
 | [0130-surrounded-regions](https://github.com/Riteshh-Guptaa/dsa/tree/master/0130-surrounded-regions) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Riteshh-Guptaa/dsa/tree/master/0240-search-a-2d-matrix-ii) |
 | [0542-01-matrix](https://github.com/Riteshh-Guptaa/dsa/tree/master/0542-01-matrix) |
+| [0778-swim-in-rising-water](https://github.com/Riteshh-Guptaa/dsa/tree/master/0778-swim-in-rising-water) |
 | [0994-rotting-oranges](https://github.com/Riteshh-Guptaa/dsa/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Riteshh-Guptaa/dsa/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Riteshh-Guptaa/dsa/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -463,6 +467,7 @@
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Riteshh-Guptaa/dsa/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Riteshh-Guptaa/dsa/tree/master/0662-maximum-width-of-binary-tree) |
 | [0743-network-delay-time](https://github.com/Riteshh-Guptaa/dsa/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/Riteshh-Guptaa/dsa/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/Riteshh-Guptaa/dsa/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Riteshh-Guptaa/dsa/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/Riteshh-Guptaa/dsa/tree/master/0802-find-eventual-safe-states) |
@@ -696,6 +701,7 @@
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Riteshh-Guptaa/dsa/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Riteshh-Guptaa/dsa/tree/master/0662-maximum-width-of-binary-tree) |
 | [0743-network-delay-time](https://github.com/Riteshh-Guptaa/dsa/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/Riteshh-Guptaa/dsa/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/Riteshh-Guptaa/dsa/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Riteshh-Guptaa/dsa/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/Riteshh-Guptaa/dsa/tree/master/0802-find-eventual-safe-states) |
@@ -742,6 +748,7 @@
 | ------- |
 | [0130-surrounded-regions](https://github.com/Riteshh-Guptaa/dsa/tree/master/0130-surrounded-regions) |
 | [0547-number-of-provinces](https://github.com/Riteshh-Guptaa/dsa/tree/master/0547-number-of-provinces) |
+| [0778-swim-in-rising-water](https://github.com/Riteshh-Guptaa/dsa/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/Riteshh-Guptaa/dsa/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/Riteshh-Guptaa/dsa/tree/master/1020-number-of-enclaves) |
 | [1631-path-with-minimum-effort](https://github.com/Riteshh-Guptaa/dsa/tree/master/1631-path-with-minimum-effort) |
@@ -801,6 +808,7 @@
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/Riteshh-Guptaa/dsa/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/Riteshh-Guptaa/dsa/tree/master/0778-swim-in-rising-water) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Riteshh-Guptaa/dsa/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1631-path-with-minimum-effort](https://github.com/Riteshh-Guptaa/dsa/tree/master/1631-path-with-minimum-effort) |
 ## Shortest Path
@@ -817,4 +825,8 @@
 |  |
 | ------- |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Riteshh-Guptaa/dsa/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
+## Minimax
+|  |
+| ------- |
+| [0778-swim-in-rising-water](https://github.com/Riteshh-Guptaa/dsa/tree/master/0778-swim-in-rising-water) |
 <!---LeetCode Topics End-->
