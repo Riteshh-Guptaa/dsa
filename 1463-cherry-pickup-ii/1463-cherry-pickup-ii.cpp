@@ -4,18 +4,19 @@ public:
         int m = grid.size();
         int n = grid[0].size();
 
-        vector<vector<vector<int>>> dp(m, vector<vector<int>> (n, vector<int>(n, INT_MIN)));
+        vector<vector<int>> dp(n, vector<int> (n, INT_MIN));
         for(int i = 0; i < n; i++){
             for(int j = 0; j < n; j++){
                 if(i == j){
-                    dp[m -1][i][j] = grid[m - 1][i];
+                    dp[i][j] = grid[m - 1][i];
                 }else{
-                    dp[m - 1][i][j] = grid[m - 1][i] + grid[m - 1][j];
+                    dp[i][j] = grid[m - 1][i] + grid[m - 1][j];
                 }
             }
         }
 
         for(int i = m - 2; i >= 0; i--){
+            vector<vector<int>> curr(n, vector<int> (n, INT_MIN));
             for(int j = 0; j < n; j++){
                 for(int k = 0; k < n; k++){
                     int value = 0;
@@ -33,16 +34,17 @@ public:
                             if(nj < 0 || nk < 0 || nj >= n || nk >= n){
                                 val = -1e9;
                             }else{
-                                val = dp[i + 1][nj][nk];
+                                val = dp[nj][nk];
                             }
                             maxi = max(val, maxi);
                         }
                     }
                     value += maxi;
-                    dp[i][j][k] = value;
+                    curr[j][k] = value;
                 }
             }
+            dp = curr;
         }
-        return dp[0][0][n - 1];
+        return dp[0][n - 1];
     }
 };
