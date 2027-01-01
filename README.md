@@ -281,6 +281,7 @@
 | [0904-fruit-into-baskets](https://github.com/Riteshh-Guptaa/dsa/tree/master/0904-fruit-into-baskets) |
 | [0907-sum-of-subarray-minimums](https://github.com/Riteshh-Guptaa/dsa/tree/master/0907-sum-of-subarray-minimums) |
 | [0930-binary-subarrays-with-sum](https://github.com/Riteshh-Guptaa/dsa/tree/master/0930-binary-subarrays-with-sum) |
+| [0931-minimum-falling-path-sum](https://github.com/Riteshh-Guptaa/dsa/tree/master/0931-minimum-falling-path-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Riteshh-Guptaa/dsa/tree/master/0992-subarrays-with-k-different-integers) |
 | [0994-rotting-oranges](https://github.com/Riteshh-Guptaa/dsa/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/Riteshh-Guptaa/dsa/tree/master/1004-max-consecutive-ones-iii) |
@@ -353,6 +354,7 @@
 | [0678-valid-parenthesis-string](https://github.com/Riteshh-Guptaa/dsa/tree/master/0678-valid-parenthesis-string) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Riteshh-Guptaa/dsa/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0907-sum-of-subarray-minimums](https://github.com/Riteshh-Guptaa/dsa/tree/master/0907-sum-of-subarray-minimums) |
+| [0931-minimum-falling-path-sum](https://github.com/Riteshh-Guptaa/dsa/tree/master/0931-minimum-falling-path-sum) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Riteshh-Guptaa/dsa/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 ## Backtracking
 |  |
@@ -441,6 +443,7 @@
 | [0542-01-matrix](https://github.com/Riteshh-Guptaa/dsa/tree/master/0542-01-matrix) |
 | [0778-swim-in-rising-water](https://github.com/Riteshh-Guptaa/dsa/tree/master/0778-swim-in-rising-water) |
 | [0827-making-a-large-island](https://github.com/Riteshh-Guptaa/dsa/tree/master/0827-making-a-large-island) |
+| [0931-minimum-falling-path-sum](https://github.com/Riteshh-Guptaa/dsa/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/Riteshh-Guptaa/dsa/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Riteshh-Guptaa/dsa/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Riteshh-Guptaa/dsa/tree/master/1091-shortest-path-in-binary-matrix) |
